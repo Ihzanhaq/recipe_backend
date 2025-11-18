@@ -1,0 +1,83 @@
+{
+  "recipe": [
+    {
+      "recipe_name": "Margherita Pizza",
+      "recipe_description": "A classic pizza topped with mozzarella, tomatoes, and basil",
+      "steps": [
+        "Prepare dough.",
+        "Spread tomato sauce.",
+        "Add cheese.",
+        "Bake.",
+        "Garnish with basil."
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_1280.jpg",
+      "id": "e9df"
+    },
+    {
+      "recipe_name": "Chicken Biryani",
+      "recipe_description": "A rich and flavorful biryani with chicken and spices.",
+      "steps": [
+        "Marinate chicken.",
+        "Half-cook rice.",
+        "Layer rice and chicken.",
+        "Cook on dum.",
+        "Serve hot."
+      ],
+      "image": "https://images.pexels.com/photos/6260921/pexels-photo-6260921.jpeg",
+      "id": "f6e1"
+    },
+    {
+      "recipe_name": "Pancakes",
+      "recipe_description": "Soft and fluffy breakfast pancakes.",
+      "steps": [
+        "Mix dry ingredients.",
+        "Add milk and eggs.",
+        "Whisk.",
+        "Cook on pan.",
+        "Serve with syrup."
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/05/07/08/56/pancakes-2291908_1280.jpg",
+      "id": "c340"
+    },
+    {
+      "recipe_name": "Veg Fried Rice",
+      "recipe_description": "Indo-Chinese fried rice with mixed vegetables.",
+      "steps": [
+        "Cook rice.",
+        "Sauté vegetables.",
+        "Add rice and sauces.",
+        "Mix well.",
+        "Serve hot."
+      ],
+      "image": "https://images.pexels.com/photos/105588/pexels-photo-105588.jpeg",
+      "id": "1e83"
+    },
+    {
+      "recipe_name": "Chocolate Brownie",
+      "recipe_description": "Fudgy and rich chocolate brownies.",
+      "steps": [
+        "Melt chocolate.",
+        "Mix batter.",
+        "Pour into tray.",
+        "Bake.",
+        "Cool and cut."
+      ],
+      "image": "https://images.pexels.com/photos/34679939/pexels-photo-34679939.jpeg",
+      "id": "7686"
+    },
+    {
+      "id": "37da",
+      "recipe_name": "Butter Chicken",
+      "recipe_description": "A rich, creamy North Indian curry made with spiced marinated chicken simmered in a buttery tomato-based gravy.",
+      "steps": [
+        "Marinate chicken with yogurt, chili powder, turmeric, and garam masala.",
+        "Grill or pan-fry the marinated chicken pieces.",
+        "Sauté onions, tomatoes, butter, and spices to make the gravy base.",
+        "Blend the mixture into a smooth paste.",
+        "Add cream and extra butter to the gravy and simmer.",
+        "Add the cooked chicken and let it absorb the flavors."
+      ],
+      "image": "https://www.allrecipes.com/thmb/8L5gq8V7Kyl3qfoDe5vhCU_rvZI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-141169-Easy-Indian-Butter-Chicken-DDMFS-4x3-beauty-588ff54d1e0f4a0788906e851e27d540.jpg"
+    }
+  ]
+}
